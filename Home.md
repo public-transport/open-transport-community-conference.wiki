@@ -1,7 +1,7 @@
 # General
 
 **Friday 17th and Saturday 18th Oct 20205.**  
-**Doors open at 9:15 on Friday.**
+**Doors open at 9:15? on Friday.**
 
 [ÖBB Open Innovation Factory](https://openinnovation.oebb.at/de/spaces)  
 Lassallestraße 5  
