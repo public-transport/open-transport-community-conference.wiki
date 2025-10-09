@@ -10,7 +10,7 @@ Austria
 
 [Conference Slide Deck](https://example.com) with more information on how the conference will work, food and drink, etc.
 
-Matrix etc
+[Conference Matrix channel](https://matrix.to/#/#open-transport:matrix.org)
 
 # Code of conduct
 
