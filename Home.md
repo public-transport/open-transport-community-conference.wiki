@@ -1,3 +1,23 @@
+# General
+
+Friday 17th and Saturday 18th Oct 20205.  
+Doors open at 9:15 on Friday.
+
+[ÖBB Open Innovation Factory](https://openinnovation.oebb.at/de/spaces)  
+Lassallestraße 5  
+1020 Wien  
+Austria  
+
+[Conference Slide Deck](https://example.com) with more information on how the conference will work, food and drink, etc.
+
+# Code of conduct
+
+to be linked here
+
+# Conference Schedule
+
+todo either here and link from page or link here to page
+
 # Session Schedule
 
 ## Saturday
