@@ -1,24 +1,66 @@
 # General
 
 **Friday 17th and Saturday 18th Oct 20205.**  
-**Doors open at 9:15? on Friday.**
+**Doors open at 9:15 on Friday.**
 
 [ÖBB Open Innovation Factory](https://openinnovation.oebb.at/de/spaces)  
 Lassallestraße 5  
 1020 Wien  
 Austria  
 
-[Conference Slide Deck](https://example.com) with more information on how the conference will work, food and drink, etc.
-
 [Conference Matrix channel](https://matrix.to/#/#open-transport:matrix.org)
 
-# Code of conduct
+## Code of conduct
 
 to be linked here
 
+## Food and drink
+
+* Friday: Lunch at ÖBB cafeteria
+* Saturday: ÖBB has ordered vegan/vegetarian wraps for us
+* Coffee/tea/tap water: available at the space
+* All other food/drink: please bring your own (multiple supermarkets in the area)
+
+## How the conference will work
+
+Our Intro slide deck with additional info will be uploaded here shortly.
+
 # Conference Schedule
 
-todo either here and link from page or link here to page
+## Friday
+
+Time | What's happening
+-- | --
+09:30 | Arrival, coffee, hello
+10:00 | Welcome from ÖBB & organizers
+10:15 | Session pitches
+11:00 | Creating the sessions schedule
+11:30 | First Session slot
+12:30 | Lunch
+14:00 | Second session slot
+15:30 | Lightning talks
+16:00 | Break
+16:15 | Third session slot
+17:15 | Time for mingling / impromptu sessions
+18:00 | Closing / heading for dinner
+
+## Saturday
+
+
+Time | What's happening
+-- | --
+09:30 | Arrival, coffee, hello
+09:45 | Welcome, finalizing the schedule for the day
+10:00 | First session slot
+11:00 | Break
+11:30 | Second Session slot
+12:30 | Lunch
+14:00 | Lightning talks
+14:30 | Break
+15:00 | Final session slot
+16:15 | Official closing
+16:30 | Time for mingling / impromptu sessions
+18:00 | Conference over
 
 # Session Schedule
 
