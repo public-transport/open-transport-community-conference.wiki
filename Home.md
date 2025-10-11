@@ -11,8 +11,7 @@ Austria
 [Conference Matrix channel](https://matrix.to/#/#open-transport:matrix.org)
 
 ## Code of conduct
-
-to be linked here
+[https://open-transport.org/code-of-conduct](https://open-transport.org/code-of-conduct/)
 
 ## Food and drink
 
