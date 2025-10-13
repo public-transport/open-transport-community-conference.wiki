@@ -19,7 +19,7 @@ Information on how to reach the event team:  to be added here
 ## Food and drink
 
 * Friday: Lunch at ÖBB cafeteria
-* Saturday: ÖBB has ordered vegan/vegetarian wraps for us
+* Saturday: ÖBB has ordered vegan/vegetarian wraps for us for lunch
 * Coffee/tea/tap water: available at the space
 * All other food/drink: please bring your own (multiple supermarkets in the area)
 
