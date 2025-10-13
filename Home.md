@@ -64,6 +64,10 @@ Time | What's happening
 16:30 | Time for mingling / impromptu sessions
 18:00 | Conference over
 
+# Lightning Talks
+
+There will be six 5 minute lightning talk slots on each day. These will be allocated by putting your name and topic into a list at the venue, first come first serve.
+
 # Session Schedule
 
 ## Saturday
