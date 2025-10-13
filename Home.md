@@ -18,10 +18,30 @@ Information on how to reach the event team:  to be added here
 
 ## Food and drink
 
-* Friday: Lunch at ÖBB cafeteria
-* Saturday: ÖBB has ordered vegan/vegetarian wraps for us for lunch
-* Coffee/tea/tap water: available at the space
-* All other food/drink: please bring your own (multiple supermarkets in the area)
+* Lunch Friday and Saturday: see below
+* Coffee, tea, and tap water: available at the space.  
+* All other food/drink: please bring your own. Multiple supermarkets are in the area.
+* Microwave is available if you need to head something up.
+
+### Lunch Friday
+
+We have vouchers for the ÖBB cafeteria, which are valid for
+
+* Main + soup + dessert
+* Main + soup + salad
+* Main + salad + dessert
+
+Here is what is on offer on Friday (translated from German)
+
+* Starter: Vegetable soup with egg
+* Vegan main (sweet): Poppy seed noodles with apple puree and icing sugar
+* Vegetarian main: Mozzarella tortellini with tomatoes, pesto and pine nuts
+* Fish main: Salmon au gratin, spinach, sauce hollandaise, potatoes
+* Dessert: fruit with cream
+
+### Lunch Saturday
+
+ÖBB has ordered vegan/vegetarian wraps for us for lunch.
 
 ## How the conference will work
 
