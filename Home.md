@@ -25,7 +25,7 @@ Information on how to reach the event team:  to be added here
 
 ### Lunch Friday
 
-We have vouchers for the ÖBB cafeteria, which are valid for
+We have vouchers for the ÖBB cafeteria, which are valid for one of
 
 * Main + soup + dessert
 * Main + soup + salad
