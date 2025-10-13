@@ -13,6 +13,7 @@ Austria
 ## Code of conduct
 
 [https://open-transport.org/code-of-conduct](https://open-transport.org/code-of-conduct/)
+
 Information on how to reach the event team:  to be added here
 
 ## Food and drink
