@@ -14,7 +14,7 @@ Austria
 
 [Conference Matrix channel](https://matrix.to/#/#open-transport:matrix.org)
 
-Conference hashtag: #opentransport2025
+Conference hashtag: #OpenTransport2025
 
 ## Code of conduct
 
