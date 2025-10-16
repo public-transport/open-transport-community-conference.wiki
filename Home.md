@@ -18,9 +18,15 @@ Conference hashtag: #OpenTransport2025
 
 ## Code of conduct
 
-[https://open-transport.org/code-of-conduct](https://open-transport.org/code-of-conduct/)
+Please make sure you have read the [Code of Conduct](https://open-transport.org/code-of-conduct/) before attending the event.
 
-Information on how to reach the event team:  to be added here
+You can contact members of the awareness team individually:
+- Kat ([`hello@krasch.io`](mailto:hello@krasch.io), no pronouns)
+- Jannis ([`mail+octu@jannisr.de`](mailto:mail+octu@jannisr.de), [`@derhuerst.49` on Signal](https://signal.me/#eu/YrLFWf6qWVrGYzQgkvLFugrjc3-OYBVDLqrzPUcXmC7OYkP4CFZEObbf3EBtOfOc), [`@derhuerst:matrix.org` on Matrix](https://matrix.to/#/@derhuerst:matrix.org), er/he).
+
+Please note that we (the awareness team) are also part of the event team.
+
+You can contact the event team (and everyone else) in the [Matrix chat `#open-transport:matrix.org`](https://matrix.to/#/#open-transport:matrix.org).
 
 ## Food and drink
 
