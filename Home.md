@@ -8,6 +8,8 @@ Lassallestraße 5
 1020 Wien  
 Austria  
 
+<img src="https://github.com/public-transport/open-transport-community-conference/blob/main/files/%C3%B6bb-entrance.png?raw=true" alt="Photo of the entrance to the ÖBB innovation factory" width="200"/>
+
 ## Social media
 
 [Conference Matrix channel](https://matrix.to/#/#open-transport:matrix.org)
