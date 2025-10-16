@@ -51,7 +51,7 @@ Here is what is on offer on Friday (translated from German)
 
 ## How the conference will work
 
-Our Intro slide deck with additional info will be uploaded here shortly.
+[Intro slide deck (draft)](https://raw.githubusercontent.com/public-transport/open-transport-community-conference/refs/heads/main/files/slides2025-draft.pdf)
 
 # Conference Schedule
 
