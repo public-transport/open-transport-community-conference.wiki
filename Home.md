@@ -8,6 +8,8 @@ Lassallestraße 5
 1020 Wien  
 Austria  
 
+## Social media
+
 [Conference Matrix channel](https://matrix.to/#/#open-transport:matrix.org)
 
 ## Code of conduct
