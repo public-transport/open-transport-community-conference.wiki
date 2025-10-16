@@ -96,6 +96,8 @@ There will be six 5 minute lightning talk slots on each day. These will be alloc
 
 # Session Schedule
 
+Session ideas proposed before the conference: https://github.com/public-transport/open-transport-community-conference/discussions
+
 ## Saturday
 
 | Time  | Co-Creation space (100) | Community Area (40) | Wooden Classroom I (12) | Wooden Classroom II (25) |
