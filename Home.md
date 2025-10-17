@@ -110,11 +110,11 @@ Session ideas proposed before the conference: https://github.com/public-transpor
 
 ## Friday
 
-| Time  | Co-Creation space (100) | Community Area (20) | Wooden Classroom I (12) | Wooden Classroom II (25) | Wooden Classroom III (12) |
+| Time  | **Room A** / Co-Creation space (100) | **Room B** / Wooden Classroom II (25) | **Room C** / Community Area (20) | **Room D** / Wooden Classroom I (12) | **Room E** / Wooden Classroom III (12) |
 |-------|-------------------------|---------------------|-------------------------|-------------------------|-------------------------|
-| 11:30 | EU regulation<br/>[Notes](https://annuel.framapad.org/p/otcc2025-1-1?lang=en) | Community-driven data formats <br/>[Notes](https://annuel.framapad.org/p/otcc2025-1-2?lang=en)| GBFS <br/>[Notes](https://annuel.framapad.org/p/otcc2025-1-3?lang=en) | Tickets <br/>[Notes](https://annuel.framapad.org/p/otcc2025-1-4?lang=en)| Event ride-sharing UI prototyping session <br/>[Notes](https://annuel.framapad.org/p/otcc2025-1-5?lang=en)
-| 14:00 | Vehicle position data <br/>[Notes](https://annuel.framapad.org/p/otcc2025-2-1?lang=en) | Transitous<br/>[Notes](https://annuel.framapad.org/p/otcc2025-2-2?lang=en)| Collaboration between community and NGOs <br/>[Notes](https://annuel.framapad.org/p/otcc2025-2-3?lang=en) | GTFS data quality "gamifications" <br/>[Notes](https://annuel.framapad.org/p/otcc2025-2-4?lang=en)|
-| 16:15 | Deutsche Bahn data - no questions asked <br/>[Notes](https://annuel.framapad.org/p/otcc2025-3-1?lang=en) |User needs and user interfaces<br/>[Notes](https://annuel.framapad.org/p/otcc2025-3-4?lang=en) | empty <br/>[Notes](https://annuel.framapad.org/p/otcc2025-3-3?lang=en) | Stop data<br/>[Notes](https://annuel.framapad.org/p/otcc2025-3-2?lang=en)|
+| 11:30 | EU regulation<br/>[Notes](https://annuel.framapad.org/p/otcc2025-1-1?lang=en) | Tickets <br/>[Notes](https://annuel.framapad.org/p/otcc2025-1-4?lang=en) | Community-driven data formats <br/>[Notes](https://annuel.framapad.org/p/otcc2025-1-2?lang=en)| GBFS <br/>[Notes](https://annuel.framapad.org/p/otcc2025-1-3?lang=en) | Event ride-sharing UI prototyping session <br/>[Notes](https://annuel.framapad.org/p/otcc2025-1-5?lang=en)
+| 14:00 | Vehicle position data <br/>[Notes](https://annuel.framapad.org/p/otcc2025-2-1?lang=en) | GTFS data quality "gamifications" <br/>[Notes](https://annuel.framapad.org/p/otcc2025-2-4?lang=en) | Transitous<br/>[Notes](https://annuel.framapad.org/p/otcc2025-2-2?lang=en)| Collaboration between community and NGOs <br/>[Notes](https://annuel.framapad.org/p/otcc2025-2-3?lang=en) |
+| 16:15 | Deutsche Bahn data - no questions asked <br/>[Notes](https://annuel.framapad.org/p/otcc2025-3-1?lang=en) | Stop data<br/>[Notes](https://annuel.framapad.org/p/otcc2025-3-2?lang=en) | User needs and user interfaces<br/>[Notes](https://annuel.framapad.org/p/otcc2025-3-4?lang=en) | empty <br/>[Notes](https://annuel.framapad.org/p/otcc2025-3-3?lang=en) |
 
 ## Saturday
 
