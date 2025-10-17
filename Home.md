@@ -103,6 +103,9 @@ There will be six 5 minute lightning talk slots on each day. These will be alloc
 
 # Session Schedule
 
+![IMG_20251017_113701791](https://github.com/user-attachments/assets/b545aa41-60e0-47e1-bfa4-87caa3c74ef6)
+
+
 Session ideas proposed before the conference: https://github.com/public-transport/open-transport-community-conference/discussions
 
 ## Saturday
