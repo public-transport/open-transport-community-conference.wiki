@@ -72,6 +72,7 @@ Time | What's happening
 11:30 | First Session slot
 12:30 | Lunch
 14:00 | Second session slot
+15:00 | Break
 15:30 | Lightning talks
 16:00 | Break
 16:15 | Third session slot
