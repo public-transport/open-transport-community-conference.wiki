@@ -108,7 +108,7 @@ There will be six 5 minute lightning talk slots on each day. These will be alloc
 
 Session ideas proposed before the conference: https://github.com/public-transport/open-transport-community-conference/discussions
 
-## Saturday
+## Friday
 
 | Time  | Co-Creation space (100) | Community Area (40) | Wooden Classroom I (12) | Wooden Classroom II (25) | Wooden Classroom III (12) |
 |-------|-------------------------|---------------------|-------------------------|-------------------------|-------------------------|
@@ -116,7 +116,7 @@ Session ideas proposed before the conference: https://github.com/public-transpor
 | 14:00 | Vehicle position data <br/>[Notes](https://annuel.framapad.org/p/otcc2025-2-1?lang=en) | Transitous<br/>[Notes](https://annuel.framapad.org/p/otcc2025-2-2?lang=en)| Collaboration between community and NGOs <br/>[Notes](https://annuel.framapad.org/p/otcc2025-2-3?lang=en) | GTFS data quality "gamifications" <br/>[Notes](https://annuel.framapad.org/p/otcc2025-2-4?lang=en)|
 | 16:15 | Deutsche Bahn data - no questions asked <br/>[Notes](https://annuel.framapad.org/p/otcc2025-3-1?lang=en) | Stop data<br/>[Notes](https://annuel.framapad.org/p/otcc2025-3-2?lang=en)| empty <br/>[Notes](https://annuel.framapad.org/p/otcc2025-3-3?lang=en) | User needs and user interfaces<br/>[Notes](https://annuel.framapad.org/p/otcc2025-3-4?lang=en)|
 
-## Sunday
+## Saturday
 
 | Time  | Co-Creation space (100) | Community Area (40) | Wooden Classroom I (12) | Wooden Classroom II (25) |
 |-------|-------------------------|---------------------|-------------------------|-------------------------|
