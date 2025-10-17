@@ -31,7 +31,7 @@ You can contact the event team (and everyone else) in the [Matrix chat `#open-tr
 ## Food and drink
 
 * Lunch Friday and Saturday: see below
-* Coffee, tea, and tap water: available at the space.  
+* Coffee, tea, and tap water: available at the space. If possible, please bring a refillable bottle with you, as number of glasses is limited.
 * All other food/drink: please bring your own. Multiple supermarkets are in the area.
 * Microwave is available if you need to head something up.
 
