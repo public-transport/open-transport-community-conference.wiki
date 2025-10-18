@@ -103,7 +103,7 @@ Time | What's happening
 
 There will be six 5 minute lightning talk slots on each day. These will be allocated by putting your name and topic into a list at the venue, first come first serve.
 
-[** Sharing pad **](https://annuel.framapad.org/p/otcc-lightning)
+[**Sharing pad**](https://annuel.framapad.org/p/otcc-lightning)
 
 # Session Schedule
 
