@@ -1,5 +1,7 @@
 # General
 
+[**-> Feedback pad**](https://annuel.framapad.org/p/otcc-feedback)
+
 **Friday 17th and Saturday 18th Oct 20205.**  
 **Doors open at 9:15 on Friday.**
 
