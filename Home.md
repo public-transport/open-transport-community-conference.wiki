@@ -2,6 +2,8 @@
 
 [**-> Feedback pad**](https://annuel.framapad.org/p/otcc-feedback)
 
+[**-> Projects pad**](https://annuel.framapad.org/p/otcc-projects) - collecting some projects that consume GTFS/NeTEX data (either directly or indirectly) for making the case for better day
+
 **Friday 17th and Saturday 18th Oct 20205.**  
 **Doors open at 9:15 on Friday.**
 
