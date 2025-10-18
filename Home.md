@@ -87,7 +87,7 @@ Time | What's happening
 09:30 | Arrival, coffee, hello
 09:45 | Welcome, finalizing the schedule for the day
 10:00 | First session slot
-11:00 | Break
+11:00 | Break + group picture
 11:30 | Second Session slot
 12:30 | Lunch
 14:00 | Lightning talks
