@@ -98,3 +98,4 @@ Too little time.. (:
 
 
 
+[Note pad](https://annuel.framapad.org/p/otcc2025-1-2?lang=en)
