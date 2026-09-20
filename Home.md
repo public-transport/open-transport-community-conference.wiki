@@ -2,7 +2,7 @@
 
 [**-> Feedback pad**](https://annuel.framapad.org/p/otcc-feedback)
 
-October 6-7, 2026: Hackdays
+October 6-7, 2026: Hackdays \
 October 8-9, 2026: (Un)conference
 
 SBB Headquarters ([OpenStreetMap](https://www.openstreetmap.org/node/3016241844))  
