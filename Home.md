@@ -6,8 +6,8 @@ October 6-7, 2026: Hackdays \
 October 8-9, 2026: (Un)conference
 
 SBB Headquarters ([OpenStreetMap](https://www.openstreetmap.org/node/3016241844))  
-Hilfikerstrasse 1
-3014 Bern
+Hilfikerstrasse 1 \
+3014 Bern \
 Switzerland
 
 ## Social media
