@@ -14,7 +14,7 @@ Switzerland
 
 [Conference Matrix channel](https://matrix.to/#/#open-transport:matrix.org)
 
-Conference hashtag: #OpenTransport2025
+Conference hashtag: #OpenTransport2026
 
 ## Code of conduct
 
