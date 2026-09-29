@@ -53,7 +53,7 @@ Thanks to support from our sponsors we were able to order catering which will pr
 - Sandwiches for lunch for hack days 
 - Standing lunch for the unconference days
 
-Lunch will be brought to our location. All food is vegetarian and/or vegan.
+Lunch will be brought to our location. All food will be vegetarian/vegan.
 
 # Hackdays Schedule
 
