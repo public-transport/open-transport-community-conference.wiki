@@ -2,13 +2,30 @@
 
 [**-> Feedback pad**](https://annuel.framapad.org/p/otcc-feedback)
 
-October 6-7, 2026: Hackdays \
-October 8-9, 2026: (Un)conference
+#### Hackdays
 
-SBB Headquarters ([OpenStreetMap](https://www.openstreetmap.org/node/3016241844))  
-Hilfikerstrasse 1 \
-3014 Bern \
-Switzerland
+* Tuesday October 6th and Wednesday October 7th 2026
+* Doors open: ???
+* **In the TS2 building**
+
+#### Conference
+
+* Thursday October 8th and Friday October 9th 2026
+* Doors open: ??
+* **In the HS1 building**
+
+#### Address
+
+> SBB Headquarters ([OpenStreetMap](https://www.openstreetmap.org/node/3016241844))  
+> Hilfikerstrasse 1 \
+> 3014 Bern \
+> Switzerland
+
+#### Practicalities
+
+* When staying overnight at an accommodation in Bern, you get free public transport in the city. [More info.](https://bern.com/en/inform/bern-ticket/bern-ticket-for-overnight-guests)
+* You may need a power plug adapter for Switzerland
+* Switzerland is not part of the EU roaming regulations
 
 ## Social media
 
