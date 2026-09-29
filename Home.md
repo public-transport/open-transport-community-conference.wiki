@@ -31,7 +31,15 @@ You can contact the event team (and everyone else) in the [Matrix chat `#open-tr
 
 ## Food and drink
 
-* todo
+Due support by our sponsors we were able to order catering which will provide:
+
+- Coffee and water during the whole event
+- Gipfeli and Brötli in the morning
+- Sandwiches for lunch for hack days
+- Standing lunch for the unconference days
+
+Lunch will be brought to our location.
+
 
 # Hackdays Schedule
 
