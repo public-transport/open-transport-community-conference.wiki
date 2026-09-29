@@ -50,8 +50,8 @@ Thanks to support from our sponsors we were able to order catering which will pr
 
 - Coffee and water during the whole event
 - Gipfeli and Brötli in the morning
-- Sandwiches for lunch for hack days
-- Standing lunch for the unconference days
+- Sandwiches for lunch for hack days (vegetarian+vegan)
+- Standing lunch for the unconference days (vegetarian+vegan)
 
 Lunch will be brought to our location.
 
