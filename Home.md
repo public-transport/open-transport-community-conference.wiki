@@ -48,7 +48,7 @@ You can contact the event team (and everyone else) in the [Matrix chat `#open-tr
 
 ## Food and drink
 
-Due support by our sponsors we were able to order catering which will provide:
+Thanks to support from our sponsors we were able to order catering which will provide:
 
 - Coffee and water during the whole event
 - Gipfeli and Brötli in the morning
@@ -57,10 +57,45 @@ Due support by our sponsors we were able to order catering which will provide:
 
 Lunch will be brought to our location.
 
-
 # Hackdays Schedule
 
 # Conference Schedule
+
+#### Thursday (preliminary schedule)
+
+
+Time | What's happening
+-- | --
+09:00 | Arrival, coffee, hello
+09:30 | Welcome from SBB & organizers
+10:00 | Session pitches
+11:00 | Break / Creating the sessions schedule
+11:30 | Lightning talks (hackdays focus)
+12:00 | Lunch
+13:30 | Session slot 1
+14:30 | Break
+15:00 | Session slot 2
+16:00 | Break
+16:15 | Lightning talks
+16:45 | Time for mingling / impromptu sessions
+17:15 | Closing / heading for dinner
+
+#### Friday (preliminary schedule)
+
+Time | What's happening
+-- | --
+09:00 | Arrival, coffee, hello
+09:30 | Session slot 3
+10:30 | Break + Group foto
+11:00 | Session slot 4
+12:00 | Lunch
+13:30 | Session slot 5
+14:30 | Break
+15:00 | Session slot 6
+16:00 | Break
+16:15 | Official closing
+16:30 |  Time for mingling / impromptu sessions
+17:15 | Closing / heading for dinner
 
 # Lightning Talks
 
