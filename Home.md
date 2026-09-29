@@ -14,14 +14,12 @@
 * Doors open: ??
 * **In the HS1 building**
 
-#### Address
+SBB Headquarters ([OpenStreetMap](https://www.openstreetmap.org/node/3016241844))  
+Hilfikerstrasse 1 \
+3014 Bern \
+Switzerland
 
-> SBB Headquarters ([OpenStreetMap](https://www.openstreetmap.org/node/3016241844))  
-> Hilfikerstrasse 1 \
-> 3014 Bern \
-> Switzerland
-
-#### Practicalities
+## Practicalities
 
 * When staying overnight at an accommodation in Bern, you get free public transport in the city. [More info.](https://bern.com/en/inform/bern-ticket/bern-ticket-for-overnight-guests)
 * You may need a power plug adapter for Switzerland
