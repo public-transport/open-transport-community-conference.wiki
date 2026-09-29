@@ -97,7 +97,7 @@ Time | What's happening
 
 # Lightning Talks
 
-There will be two or three sessions of six 5 minute lightning talk slots. These will be allocated by putting your name and topic into a list at the venue, first come first serve.
+There will be two or three lightning talk sessions. Each will have 6 slots of 5 minutes each. These will be allocated by putting your name and topic into a list at the venue, first come first serve.
 
 # Conference Session Schedule
 
