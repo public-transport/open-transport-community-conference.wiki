@@ -5,13 +5,13 @@
 #### Hackdays
 
 * Tuesday October 6th and Wednesday October 7th 2026
-* Doors open: ???
+* Doors open: 09:00
 * **In the TS2 building**
 
 #### Conference
 
 * Thursday October 8th and Friday October 9th 2026
-* Doors open: ??
+* Doors open: 09:00
 * **In the HS1 building**
 
 SBB Headquarters ([OpenStreetMap](https://www.openstreetmap.org/node/3016241844))  
@@ -56,6 +56,14 @@ Thanks to support from our sponsors we were able to order catering which will pr
 Lunch will be brought to our location. All food will be vegetarian/vegan.
 
 # Hackdays Schedule
+
+Time | What's happening
+-- | --
+09:00 | Arrival, coffee, hello
+09:30 | Hacking
+12:00 | Lunch
+13:30 | Hacking
+17:15 | Closing / heading for dinner
 
 # Conference Schedule
 
