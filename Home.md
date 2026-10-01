@@ -62,6 +62,10 @@ Time | What's happening
 13:30 | Hacking
 17:30 | End
 
+Some project teams have move specific plans for the hack days already:
+* [OTP Summit 2026 Bern](https://www.opentripplanner.org/bern2026/)
+* [Transitous @ OTCC 2026](https://github.com/public-transport/transitous/wiki/Open-Transport-Community-Conference-2026)
+
 # Conference Schedule
 
 #### Thursday (preliminary schedule)
