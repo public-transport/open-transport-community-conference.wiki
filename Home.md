@@ -41,13 +41,13 @@ Please note that we (the awareness team) are also part of the event team.
 
 You can contact the event team (and everyone else) in the [Matrix chat `#open-transport:matrix.org`](https://matrix.to/#/#open-transport:matrix.org).
 
-## Food and drink
+## Food and drinks
 
 Thanks to support from our sponsors we were able to order catering which will provide:
 
 - Coffee and water during the whole event
 - Gipfeli and Brötli in the morning
-- Sandwiches for lunch for hack days 
+- Sandwiches for lunch for hack days
 - Standing lunch for the unconference days
 
 Lunch will be brought to our location. All food will be vegetarian/vegan.
@@ -60,7 +60,7 @@ Time | What's happening
 09:30 | Hacking
 12:00 | Lunch
 13:30 | Hacking
-17:15 | Closing / heading for dinner
+17:30 | End
 
 # Conference Schedule
 
@@ -73,15 +73,15 @@ Time | What's happening
 09:30 | Welcome from SBB & organizers
 10:00 | Session pitches
 11:00 | Break / Creating the sessions schedule
-11:30 | Lightning talks (hackdays focus)
+11:30 | Lightning talks 1
 12:00 | Lunch
 13:30 | Session slot 1
 14:30 | Break
 15:00 | Session slot 2
 16:00 | Break
-16:15 | Lightning talks
+16:15 | Lightning talks 2
 16:45 | Time for mingling / impromptu sessions
-17:15 | Closing / heading for dinner
+17:30 | End
 
 #### Friday (preliminary schedule)
 
@@ -96,13 +96,14 @@ Time | What's happening
 14:30 | Break
 15:00 | Session slot 6
 16:00 | Break
-16:15 | Official closing
-16:30 |  Time for mingling / impromptu sessions
-17:15 | Closing / heading for dinner
+16:15 | Lightning Talks 3
+16:45 | Official closing
+17:00 |  Time for mingling / impromptu sessions
+17:30 | End
 
 # Lightning Talks
 
-There will be two or three lightning talk sessions. Each will have 6 slots of 5 minutes each. These will be allocated by putting your name and topic into a list at the venue, first come first serve.
+There will be three lightning talk sessions. Each will have 6 slots of 5 minutes each. These will be allocated by putting your name and topic into a list at the venue, first come first serve. This is also a good opportunity to present results from the hack days!
 
 # Conference Session Schedule
 
