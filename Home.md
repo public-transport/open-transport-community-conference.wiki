@@ -6,18 +6,13 @@
 
 * Tuesday October 6th and Wednesday October 7th 2026
 * Doors open: 09:00
-* **In the TS2 building**
+* **In the TS2 building** ([Trüsselstrasse 2, 3014 Bern](https://www.openstreetmap.org/way/690402784))
 
 #### Conference
 
 * Thursday October 8th and Friday October 9th 2026
 * Doors open: 09:00
-* **In the HS1 building**
-
-SBB Headquarters ([OpenStreetMap](https://www.openstreetmap.org/node/3016241844))  
-Hilfikerstrasse 1 \
-3014 Bern \
-Switzerland
+* **In the HS1 building** ([Hilfikerstrasse 1, 3014 Bern](https://www.openstreetmap.org/node/3016241844))
 
 ## Practicalities
 
