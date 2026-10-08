@@ -118,14 +118,14 @@ We will create the schedule together on the first day of the un-conference and t
 
 | Time  | Room 1.C.07 | Room 1.C.06 | Room 1.C.05 | Foyer |
 |-------|-------------------------|---------------------|-------------------------|-------------------------|
-| 13:30 | [Pad](https://annuel.framapad.org/p/otcc2026-session-1-1) | [Pad](https://annuel.framapad.org/p/otcc2026-session-1-2) | [Pad](https://annuel.framapad.org/p/otcc2026-session-1-3) | [Pad](https://annuel.framapad.org/p/otcc2026-session-1-4) |
-| 15:00 | [Pad](https://annuel.framapad.org/p/otcc2026-session-2-1) | [Pad](https://annuel.framapad.org/p/otcc2026-session-2-2) | [Pad](https://annuel.framapad.org/p/otcc2026-session-2-3) | [Pad](https://annuel.framapad.org/p/otcc2026-session-2-4) |
+| 13:30 | [Border Control](https://annuel.framapad.org/p/otcc2026-session-1-1) | [Transit Quality Analysis](https://annuel.framapad.org/p/otcc2026-session-1-2) | [Crowdsourced Transit Data](https://annuel.framapad.org/p/otcc2026-session-1-3) | [Routing Algorithms, Raptor, ULTRA, …](https://annuel.framapad.org/p/otcc2026-session-1-4) |
+| 15:00 | [SIRI](https://annuel.framapad.org/p/otcc2026-session-2-1) | [Ticketing for People](https://annuel.framapad.org/p/otcc2026-session-2-2) | [C-ITS](https://annuel.framapad.org/p/otcc2026-session-2-3) | [GTFS Extensions](https://annuel.framapad.org/p/otcc2026-session-2-4) |
 
 ## Friday
 
 | Time  | Room 1.C.07 | Room 1.C.06 | Room 1.C.05 | Foyer |
 |-------|-------------------------|---------------------|-------------------------|-------------------------|
-| 09:30 | [Pad](https://annuel.framapad.org/p/otcc2026-session-3-1) | [Pad](https://annuel.framapad.org/p/otcc2026-session-3-2) | [Pad](https://annuel.framapad.org/p/otcc2026-session-3-3) | [Pad](https://annuel.framapad.org/p/otcc2026-session-3-4) |
-| 11:00 | [Pad](https://annuel.framapad.org/p/otcc2026-session-4-1) | [Pad](https://annuel.framapad.org/p/otcc2026-session-4-2) | [Pad](https://annuel.framapad.org/p/otcc2026-session-4-3) | [Pad](https://annuel.framapad.org/p/otcc2026-session-4-4) |
-| 13:30 | [Pad](https://annuel.framapad.org/p/otcc2026-session-5-1) | [Pad](https://annuel.framapad.org/p/otcc2026-session-5-2) | [Pad](https://annuel.framapad.org/p/otcc2026-session-5-3) | [Pad](https://annuel.framapad.org/p/otcc2026-session-5-4) |
-| 15:00 | [Pad](https://annuel.framapad.org/p/otcc2026-session-6-1) | [Pad](https://annuel.framapad.org/p/otcc2026-session-6-2) | [Pad](https://annuel.framapad.org/p/otcc2026-session-6-3) | [Pad](https://annuel.framapad.org/p/otcc2026-session-6-4) |
+| 09:30 | [Realtime Vehicle Position Sharing on Open-Data](https://annuel.framapad.org/p/otcc2026-session-3-1) | [EU Passenger Package](https://annuel.framapad.org/p/otcc2026-session-3-2) | [Ask a question panel](https://annuel.framapad.org/p/otcc2026-session-3-3) | [Map Matching Algorithms and Implementations](https://annuel.framapad.org/p/otcc2026-session-3-4) |
+| 11:00 | [NeTEx Deep Dive + OpenStation Q&A](https://annuel.framapad.org/p/otcc2026-session-4-1) | [BT4PT](https://annuel.framapad.org/p/otcc2026-session-4-2) | [AMA about UK Rail Data](https://annuel.framapad.org/p/otcc2026-session-4-3) | [Travelling with bicycles](https://annuel.framapad.org/p/otcc2026-session-4-4) |
+| 13:30 | [Deckplans / Seatmaps in NeTEx](https://annuel.framapad.org/p/otcc2026-session-5-1) | [OTP Usage](https://annuel.framapad.org/p/otcc2026-session-5-2) | [Opened Data](https://annuel.framapad.org/p/otcc2026-session-5-3) | [PT-Data / OSM QA Tooling](https://annuel.framapad.org/p/otcc2026-session-5-4) |
+| 15:00 | [On Demand, Flexible, Microtransit](https://annuel.framapad.org/p/otcc2026-session-6-1) | [Onboarding](https://annuel.framapad.org/p/otcc2026-session-6-2) | [Opened Data](https://annuel.framapad.org/p/otcc2026-session-6-3) | [App UX for people](https://annuel.framapad.org/p/otcc2026-session-6-4) |
