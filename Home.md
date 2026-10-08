@@ -116,14 +116,14 @@ We will create the schedule together on the first day of the un-conference and t
 
 ## Thursday
 
-| Time  | Room 1 | Room 2 | Room 3 | Foyer |
+| Time  | Room 1.C.07 | Room 1.C.06 | Room 1.C.05 | Foyer |
 |-------|-------------------------|---------------------|-------------------------|-------------------------|
 | 13:30 | [Pad](https://annuel.framapad.org/p/otcc2026-session-1-1) | [Pad](https://annuel.framapad.org/p/otcc2026-session-1-2) | [Pad](https://annuel.framapad.org/p/otcc2026-session-1-3) | [Pad](https://annuel.framapad.org/p/otcc2026-session-1-4) |
 | 15:00 | [Pad](https://annuel.framapad.org/p/otcc2026-session-2-1) | [Pad](https://annuel.framapad.org/p/otcc2026-session-2-2) | [Pad](https://annuel.framapad.org/p/otcc2026-session-2-3) | [Pad](https://annuel.framapad.org/p/otcc2026-session-2-4) |
 
 ## Friday
 
-| Time  | Room 1 | Room 2 | Room 3 | Foyer |
+| Time  | Room 1.C.07 | Room 1.C.06 | Room 1.C.05 | Foyer |
 |-------|-------------------------|---------------------|-------------------------|-------------------------|
 | 09:30 | [Pad](https://annuel.framapad.org/p/otcc2026-session-3-1) | [Pad](https://annuel.framapad.org/p/otcc2026-session-3-2) | [Pad](https://annuel.framapad.org/p/otcc2026-session-3-3) | [Pad](https://annuel.framapad.org/p/otcc2026-session-3-4) |
 | 11:00 | [Pad](https://annuel.framapad.org/p/otcc2026-session-4-1) | [Pad](https://annuel.framapad.org/p/otcc2026-session-4-2) | [Pad](https://annuel.framapad.org/p/otcc2026-session-4-3) | [Pad](https://annuel.framapad.org/p/otcc2026-session-4-4) |
