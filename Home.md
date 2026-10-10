@@ -113,7 +113,7 @@ There will be three lightning talk sessions. Each will have 6 slots of 5 minutes
 ## Thursday, 11:30
 
 * 50GB of NeTEx - LinkingSST and OpenTripPlanner, by Ehrenfried & Zsombor Welker ([slides](https://github.com/user-attachments/files/33282641/Copy.of.50GB.of.NeTEx.-.LinkingSTT.and.OpenTripPlanner.pdf))
-* NeTEx import pipeline into OTP at ENTUR
+* Entur - NeTEx import pipeline for OTP, by Vincent Paturet ([slides](https://github.com/user-attachments/files/33282756/more-data-pipelines-bern-5min-2.pdf))
 * Data Pipelines for Large OTP Deployments - Using the Kubernetes Operator Pattern to automate graph builds and deployments, by Max Gosau ([slides](https://github.com/user-attachments/files/33282665/DataPipelinesForOTPDeployments.pdf))
 * Vahrplan
 * Trakπ - A zero-maintenance testing approach for journey planners
