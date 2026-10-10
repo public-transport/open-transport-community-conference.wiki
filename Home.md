@@ -133,7 +133,7 @@ There will be three lightning talk sessions. Each will have 6 slots of 5 minutes
 * Mapping railway speed restrictions & elevator outage crowdsourcing
 * TMC Alert-C to OSM, by Lukas ([slides](https://github.com/user-attachments/files/33283356/osm-aligner-open-transport-2.pdf))
 * BusOne Italy PT Data
-* ViewFinder
+* ViewFinder ([slides](https://github.com/user-attachments/files/33283380/2026-10-08_ViewFinder_OTCC.pdf))
 * deckplan.app
 * MOTIS @ MOBIDROM - Current development topics ([slides](https://github.com/user-attachments/files/33282591/MOTIS.at.MOBIDROM.-.OTCC.LT.pdf))
 
