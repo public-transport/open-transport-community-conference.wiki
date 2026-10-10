@@ -135,7 +135,7 @@ There will be three lightning talk sessions. Each will have 6 slots of 5 minutes
 * BusOne Italy PT Data
 * ViewFinder
 * deckplan.app
-* MOTIS @ MOBIDROM - Current development topics
+* MOTIS @ MOBIDROM - Current development topics ([slides](https://github.com/user-attachments/files/33282591/MOTIS.at.MOBIDROM.-.OTCC.LT.pdf))
 
 # Conference Session Schedule
 
