@@ -126,7 +126,7 @@ There will be three lightning talk sessions. Each will have 6 slots of 5 minutes
 * Photon & Entur
 * FlowRide
 * GTFS Binary
-* OpenRail Association
+* OpenRail Association ([slides](https://github.com/user-attachments/files/33283331/OpenRail.Association.-.OTCC.2026.-.Max.Mehl.pdf))
 
 ## Friday, 16:15
 
