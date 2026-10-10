@@ -131,7 +131,7 @@ There will be three lightning talk sessions. Each will have 6 slots of 5 minutes
 ## Friday, 16:15
 
 * Mapping railway speed restrictions & elevator outage crowdsourcing
-* TMC Alert-C to OSM
+* TMC Alert-C to OSM, by Lukas ([slides](https://github.com/user-attachments/files/33283356/osm-aligner-open-transport-2.pdf))
 * BusOne Italy PT Data
 * ViewFinder
 * deckplan.app
