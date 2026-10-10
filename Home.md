@@ -123,7 +123,7 @@ There will be three lightning talk sessions. Each will have 6 slots of 5 minutes
 
 * OpenTripPlanner hack day results ([slides](https://github.com/user-attachments/files/33283466/OpenTripPlanner.hack.days.results.pdf))
 * The European Rail Passengers Union ([slides](https://github.com/user-attachments/files/33282699/erpu-lightnigh-talk.pdf))
-* Photon & Entur
+* Customizing search with Photon - Showcasing Photon at Entur, by Sarah Hoffmann & Sigurd Totland ([slides](https://github.com/user-attachments/files/33283557/Photon.presentation.pdf))
 * FlowRide
 * GTFS Binary, by Ilja Zverev ([slides](https://github.com/user-attachments/files/33283497/ilja-gtfs-binary-ot26.pdf))
 * OpenRail Association ([slides](https://github.com/user-attachments/files/33283331/OpenRail.Association.-.OTCC.2026.-.Max.Mehl.pdf))
