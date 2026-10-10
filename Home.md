@@ -121,7 +121,21 @@ There will be three lightning talk sessions. Each will have 6 slots of 5 minutes
 
 ## Thursday, 16:15
 
+* OpenTripPlanner hack day results
+* The European Rail Passengers Union
+* Photon & Entur
+* FlowRide
+* GTFS Binary
+* OpenRail Association
+
 ## Friday, 16:15
+
+* Mapping railway speed restrictions & elevator outage crowdsourcing
+* TMC Alert-C to OSM
+* BusOne Italy PT Data
+* ViewFinder
+* deckplan.app
+* MOTIS @ MOBIDROM - Current development topics
 
 # Conference Session Schedule
 
