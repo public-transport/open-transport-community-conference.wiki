@@ -110,6 +110,19 @@ Time | What's happening
 
 There will be three lightning talk sessions. Each will have 6 slots of 5 minutes each. These will be allocated by putting your name and topic into a list at the venue, first come first serve. This is also a good opportunity to present results from the hack days!
 
+## Thursday, 11:30
+
+* 50GB of NeTEx - LinkingSST and OpenTripPlanner, by Ehrenfried & Zsombor Welker
+* NeTEx import pipeline into OTP at ENTUR
+* Data Pipelines for Large OTP Deployments - Using the Kubernetes Operator Pattern to automate graph builds and deployments, by Max Gosau
+* Vahrplan
+* Trakπ - A zero-maintenance testing approach for journey planners
+* TeSpace - Stochastic Routing
+
+## Thursday, 16:15
+
+## Friday, 16:15
+
 # Conference Session Schedule
 
 We will create the schedule together on the first day of the un-conference and then post it here.
