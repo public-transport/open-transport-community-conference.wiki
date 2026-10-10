@@ -122,7 +122,7 @@ There will be three lightning talk sessions. Each will have 6 slots of 5 minutes
 ## Thursday, 16:15
 
 * OpenTripPlanner hack day results
-* The European Rail Passengers Union
+* The European Rail Passengers Union ([slides](https://github.com/user-attachments/files/33282699/erpu-lightnigh-talk.pdf))
 * Photon & Entur
 * FlowRide
 * GTFS Binary
