@@ -1,5 +1,3 @@
-[Transit Quality Analysis.pdf](https://github.com/user-attachments/files/33452009/Transit.Quality.Analysis.pdf)
-
 **Interests in group**
 
  * Likely several related projects doing similar analyses on different datasets
