@@ -130,7 +130,7 @@ There will be three lightning talk sessions. Each will have 6 slots of 5 minutes
 
 ## Friday, 16:15
 
-* Mapping railway speed restrictions & elevator outage crowdsourcing
+* Mapping railway speed restrictions & elevator outage crowdsourcing ([slides](https://github.com/user-attachments/files/33458997/railway-speed-restrictions_elevator-status_OTCC-2026_Mate-Gyongyosi.pdf))
 * TMC Alert-C to OSM, by Lukas ([slides](https://github.com/user-attachments/files/33283356/osm-aligner-open-transport-2.pdf))
 * BusOne Italy PT Data ([website](https://proxy.busone.app/))
 * ViewFinder ([slides](https://github.com/user-attachments/files/33283380/2026-10-08_ViewFinder_OTCC.pdf))
