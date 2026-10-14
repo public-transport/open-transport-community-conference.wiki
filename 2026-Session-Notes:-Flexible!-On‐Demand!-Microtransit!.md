@@ -41,8 +41,6 @@
        * Development of autonomous vehicles
 
 
+Could we perhaps have a screenshot of the proposed algorithm, that decides on whether to show the user the on-demand transport (or only the public transport)? Or a contact info would also do. -> if https://www.primaplusoev.de/ https://github.com/motis-project/prima is meant by this, get in touch with MOTIS people, e.g. Felix
+
 https://annuel.framapad.org/p/otcc2026-session-6-1
-
-
-
-Could we perhaps have a screenshot of the proposed algorithm, that decides on whether to show the user the on-demand transport (or only the public transport)? Or a contact info would also do.
