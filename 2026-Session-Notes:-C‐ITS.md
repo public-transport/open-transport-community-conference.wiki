@@ -37,8 +37,8 @@ Discussion on C-ITS PKI: There are different Levels (0 = testing, 1 = pre-produc
 
 **SREM**
 
-[opentrafficconference_citrus.pdf](https://github.com/user-attachments/files/33452156/opentrafficconference_citrus.pdf)
-[C-ITS-Signal-Request-Message.pdf](https://github.com/user-attachments/files/33452504/C-ITS-Signal-Request-Message.pdf)
+* [opentrafficconference_citrus.pdf](https://github.com/user-attachments/files/33452156/opentrafficconference_citrus.pdf)
+* [C-ITS-Signal-Request-Message.pdf](https://github.com/user-attachments/files/33452504/C-ITS-Signal-Request-Message.pdf)
 
 
 One of the reasons C-ITS is currently being deployed in cities at such a high rate is that one of the standards (VDV ?, also known as R09) for public transport prioritization is approaching EOL (for some of the frequencies used there).
