@@ -103,5 +103,6 @@ vehicle units für fahrräder:
 [https://media.ccc.de/v/2026-661-wie-lange-ist-noch-grun-ampelphasen-per-wlan-empfangen](https://media.ccc.de/v/2026-661-wie-lange-ist-noch-grun-ampelphasen-per-wlan-empfangen)
 
 
+https://annuel.framapad.org/p/otcc2026-session-2-3
 
 
