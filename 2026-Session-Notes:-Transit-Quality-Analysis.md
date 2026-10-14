@@ -127,4 +127,6 @@ static maps  [https://compute.olie.science/expo\_dir](https://compute.olie.scien
 
 Swiss ÖV-Güteklassen spec sheet: [https://www.are.admin.ch/dam/de/sd-web/AZsFQRE7tiOY/oev-gueteklassen-berechnungsmethodikare.pdf](https://www.are.admin.ch/dam/de/sd-web/AZsFQRE7tiOY/oev-gueteklassen-berechnungsmethodikare.pdf)
 
+https://annuel.framapad.org/p/otcc2026-session-1-2
+
 
