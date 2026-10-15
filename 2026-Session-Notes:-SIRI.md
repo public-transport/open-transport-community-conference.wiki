@@ -7,13 +7,11 @@ Start: 2026-10-08 15:00
 
 
 
-David \& Holger introduces their topic: The Austrian SIRI Profile. David acknowledged that people don't want another profile. Holger gave a quick introduction to what SIRI is: a European real-time data standard.
+David \& Holger introduces their topic: The Austrian SIRI Profile. David acknowledged that people don't want another completely different profile. Holger gave a quick introduction to what SIRI is: a European real-time data standard.
 
 
 
 Holger asked what the pain points are:
-
-    
 
    * OEBB reported that generating IDs from various sources is a pain.
    * Theo said that learning how to build it is hard.
@@ -25,6 +23,7 @@ Holger asked what the pain points are:
 
 Holger \& David want to point to that the Austrian profile has lots of examples that document the use cases.
 
+A draft version that is currently worked on can be found : [here](https://wiki.xatellite.space/s/ca577716-da53-45ab-8e9d-f16b7279f43b)
 
 
 Which SIRI flavours do people use?
