@@ -13,7 +13,7 @@ David \& Holger introduces their topic: The Austrian SIRI Profile. David acknowl
 
 Holger asked what the pain points are:
 
-   * OEBB reported that generating IDs from various sources is a pain.
+   * Jonas of ÖBB reported that generating IDs from various sources is a pain.
    * Theo said that learning how to build it is hard.
    * Sebastian said that everything being optional is hard.
    * Brede said that railway data is difficult in Norway.
@@ -46,7 +46,7 @@ David asked if people should publish the quality dashboards. Brede said that thi
 
 
 
-OEBB reported that XML is pain and all the options are difficult to navigate.
+Jonas of ÖBB reported that XML is pain and all the options are difficult to navigate.
 
 
 
