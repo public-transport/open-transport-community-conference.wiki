@@ -50,7 +50,7 @@ Use svg?
    * 
 
 
-### Examples of Deckplans:
+### Examples of Deckplans and related projects:
 
 - [https://www.vagonweb.cz/](https://www.vagonweb.cz/)
 
