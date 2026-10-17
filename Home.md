@@ -88,7 +88,7 @@ Time | What's happening
 16:45 | Time for mingling / impromptu sessions
 17:30 | End
 
-#### Friday (preliminary schedule)
+#### Friday
 
 Time | What's happening
 -- | --
@@ -102,8 +102,8 @@ Time | What's happening
 15:00 | Session slot 6
 16:00 | Break
 16:15 | Lightning Talks 3
-16:45 | Official closing
-17:00 |  Time for mingling / impromptu sessions
+16:45 | Closing ([slides](https://github.com/user-attachments/files/33593746/OpenTransportCommunityConference2026-Closing.pdf))
+17:00 | Time for mingling / impromptu sessions
 17:30 | End
 
 # Lightning Talks
