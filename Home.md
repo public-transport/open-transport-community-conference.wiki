@@ -69,13 +69,13 @@ Some project teams have move specific plans for the hack days already:
 
 # Conference Schedule
 
-#### Thursday (preliminary schedule)
+#### Thursday
 
 
 Time | What's happening
 -- | --
 09:00 | Arrival, coffee, hello
-09:30 | Welcome from SBB & organizers
+09:30 | Welcome from SBB & organizers ([slides](https://github.com/user-attachments/files/33593656/OpenTransportCommunityConference2026-Welcome.pdf))
 10:00 | Session pitches
 11:00 | Break / Creating the sessions schedule
 11:30 | Lightning talks 1
